@@ -33,6 +33,4 @@ class Calculadora(ctk.CTk):
     def on_click(self, valor):
         # Lógica de processamento de cliques (a implementar conforme necessidade)
         print(f"Clicou: {valor}")
-
-app = Calculadora()
-app.mainloop()
+        
