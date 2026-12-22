@@ -1,9 +1,10 @@
 #chama a interface do programa
-from src.ui import Calculadora
+from ui import Calculadora
 
 def main():
-    app = CalculadoraApp()
+    app = Calculadora()
     app.mainloop()
 
 if __name__ == "__main__":
     main()
+
