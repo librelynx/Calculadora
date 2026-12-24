@@ -8,10 +8,10 @@ Primeiro programa completo escrito em Python.
 3) Localize o arquivo main.py usando o comando `ls` para listar todos arquivos do diretório;
 4) Ainda no terminal digite `python3` main.py para executar o programa.
 
-### **Nota: este é um pequeno projeto de estudo. Que utiliza IA na criação do código com intenção de aprendizado.**
+**Nota: este é um pequeno projeto de estudo. Que utiliza IA na criação do código com intenção de aprendizado.**
 
 **Novidades**
-o aplicativo se adapta ao estilo escuro e claro do sistema.
+O aplicativo se adapta ao estilo escuro e claro do sistema.
 
 <img src="https://64.media.tumblr.com/2f4e5bd5794cb6bba274415df0fb1943/258a722c67fedd28-33/s400x600/f43a3776766427527e1a8025cf374a5863770d64.pnj" alt="print da tela">
 
